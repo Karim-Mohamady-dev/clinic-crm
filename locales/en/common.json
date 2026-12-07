@@ -1,1 +1,263 @@
-{"actions":{"cancel":"Cancel","reset":"Reset demo data"},"app":{"name":"Medora Clinic","tagline":"Clinic Operations Dashboard"},"billing":{"amount":"Amount","date":"Date","invoice":"Invoice","markPaid":"Mark paid","overdue":"Overdue","paid":"Paid","patient":"Patient","pending":"Pending","service":"Service","status":"Status","subtitle":"Invoices and payments, totals computed live from the invoice list","title":"Billing summary","totalBilled":"Total billed"},"chart":{"subtitle":"Appointments per day this week — Friday is today","title":"This week","total":"Total this week"},"doctors":{"available":"Available","inConsultation":"In consultation","off":"Off","shift":"Shift","specialty":"Specialty","subtitle":"Who is on duty today and what they are doing now","title":"Doctors on duty"},"footer":{"demo":"Demo data — all patients, doctors, appointments and figures are fictional sample data.","madeWith":"Built with React, TypeScript, Vite and Tailwind CSS."},"form":{"added":"Appointment added to the schedule.","chooseDoctor":"Choose a doctor","choosePatient":"Choose a patient","dateLabel":"Date","doctorLabel":"Doctor","doubleBooked":"That doctor already has an appointment at that date and time. Pick another time.","reasonLabel":"Reason","reasonPlaceholder":"e.g. Follow-up visit","reasonRequired":"Enter a reason for the visit.","selectDate":"Pick a date.","selectDoctor":"Choose a doctor.","selectPatient":"Choose a patient.","selectTime":"Pick a time.","submit":"Add appointment","subtitle":"Book a new visit — double-bookings are rejected","timeLabel":"Time","title":"Add appointment"},"header":{"greeting":"Good morning","subtitle":"Friday, 27 November 2026","title":"Clinic Operations"},"patients":{"age":"Age","balance":"Outstanding balance","detail":"Patient details","lastVisit":"Last visit","noResults":"No patients match that search.","noUpcoming":"No upcoming appointments.","phone":"Phone","searchPlaceholder":"Search patients by name…","subtitle":"Search, open a patient, and see their visits and balance","title":"Patients","upcoming":"Upcoming appointments","view":"View"},"rooms":{"available":"Available","cleaning":"Cleaning","markReady":"Mark ready","occupancyRate":"Occupancy rate","occupied":"Occupied","subtitle":"Exam rooms, consultation rooms and treatment rooms","title":"Rooms & beds","type":"Type"},"schedule":{"checkIn":"Check in","complete":"Complete","doctor":"Doctor","empty":"No appointments for today.","patient":"Patient","reason":"Reason","status":"Status","subtitle":"Today's appointments — check patients in and complete visits","time":"Time","title":"Today's appointments"},"stats":{"appointments":"Appointments today","appointmentsSub":"On the schedule for 27 Nov","checkedIn":"Checked in","checkedInSub":"Waiting to be seen","occupancy":"Room occupancy","occupancySub":"Rooms occupied right now","outstanding":"Outstanding balance","outstandingSub":"Pending + overdue invoices"},"status":{"checkedIn":"Checked-in","completed":"Completed","confirmed":"Confirmed","noShow":"No-show"}}
+{
+  "nav": {
+    "product": "The day",
+    "features": "What's inside",
+    "how": "How it works",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "cta": "See a clinic day",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "العربية"
+  },
+  "hero": {
+    "eyebrow": "Clinic software",
+    "title": "The diary, the file and the follow-up in one place",
+    "subtitle": "Rounds runs the clinic day: who is booked, what happened last visit, the prescription, and the follow-up that actually gets sent. Built for a two-room clinic, not a hospital.",
+    "proof": "22 patients a day · 1 file per patient · follow-ups sent for you",
+    "trust": "180 clinics run on Rounds",
+    "photoAlt": "A doctor with a patient in a small clinic room",
+    "caption": "Today's diary, 09:00 to 17:30"
+  },
+  "panel": {
+    "label": "Today",
+    "note": "Every visit keeps the note, the prescription and the follow-up in one record.",
+    "items": [
+      {
+        "name": "09:00 · Nour H.",
+        "meta": "Follow-up · last visit 12 Nov · blood pressure logged",
+        "value": "Checked in"
+      },
+      {
+        "name": "09:30 · Adel M.",
+        "meta": "New patient · referral from Dr. Sabry",
+        "value": "Waiting"
+      },
+      {
+        "name": "10:00 · Salma K.",
+        "meta": "Lab results attached · 3 markers flagged",
+        "value": "Ready"
+      },
+      {
+        "name": "10:30 · Hany F.",
+        "meta": "No-show twice · reminder sent yesterday",
+        "value": "Unconfirmed"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "180",
+        "label": "clinics running on Rounds"
+      },
+      {
+        "value": "22",
+        "label": "patients in a typical clinic day"
+      },
+      {
+        "value": "1",
+        "label": "file per patient, from the first visit"
+      },
+      {
+        "value": "84%",
+        "label": "of follow-ups sent without anyone chasing"
+      }
+    ],
+    "note": "The diary, the file and the follow-up share one patient record."
+  },
+  "problem": {
+    "eyebrow": "Why Rounds",
+    "title": "The file is in a drawer and the follow-up never happens",
+    "text": "The desk keeps a paper diary, the notes are in a notebook, the prescription is written twice, and the patient who needed a check in two weeks is never called.",
+    "items": [
+      {
+        "title": "One patient record",
+        "text": "Every visit, note, prescription and lab result under one name, searchable in the room while the patient is sitting there."
+      },
+      {
+        "title": "Follow-ups that send",
+        "text": "A follow-up date set during the visit becomes a message the patient gets, in Arabic or English, without the desk remembering."
+      },
+      {
+        "title": "A diary that fits the rooms",
+        "text": "Two rooms means two columns. Booking shows what is actually free, not a grid of slots that do not exist."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "What's inside",
+    "title": "What the clinic uses",
+    "items": [
+      {
+        "title": "Diary and booking",
+        "text": "Per room and per doctor, with online booking the patient can use without calling."
+      },
+      {
+        "title": "Patient file",
+        "text": "Visits, notes, vitals, allergies and lab files in date order, with search."
+      },
+      {
+        "title": "Prescriptions",
+        "text": "Written once, printed or sent, with the dose and duration on the record."
+      },
+      {
+        "title": "Follow-ups",
+        "text": "A date set in the visit becomes a message, with a list of who has not replied."
+      },
+      {
+        "title": "Billing and receipts",
+        "text": "What was charged, what was paid, and a receipt the patient keeps."
+      },
+      {
+        "title": "Arabic and English",
+        "text": "The whole clinic in either language, right to left included."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "How it works",
+    "title": "Set the rooms, run the day",
+    "items": [
+      {
+        "title": "Set rooms and hours",
+        "text": "Two rooms, the doctors and the hours each one works. Online booking opens the same day."
+      },
+      {
+        "title": "Run the diary",
+        "text": "Check-in, the note in the room, the prescription, and the next appointment before the patient leaves."
+      },
+      {
+        "title": "Read the evening list",
+        "text": "Who did not come, who needs a follow-up, and what the day earned, on one screen."
+      }
+    ]
+  },
+  "social": {
+    "eyebrow": "Clinics",
+    "title": "What clinics say",
+    "items": [
+      {
+        "quote": "The follow-up list is the reason I kept it. Patients who needed a check in two weeks actually got one, without the desk chasing anyone.",
+        "name": "Dr. Hala Nabil",
+        "role": "Internal medicine, Mohandessin",
+        "avatar": "avatar-2.jpg"
+      },
+      {
+        "quote": "Two rooms, one diary, no double bookings. That was the whole reason we moved off paper.",
+        "name": "Dr. Tarek Sabry",
+        "role": "Dental clinic, Maadi",
+        "avatar": "avatar-1.jpg"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Per clinic",
+    "subtitle": "Unlimited patients and users. You pay for the clinic, not per seat.",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "yearlyNote": "Save 20%",
+    "note": "Prices in USD per clinic.",
+    "popular": "Most clinics pick this",
+    "tiers": [
+      {
+        "name": "Clinic",
+        "desc": "Up to 2 rooms",
+        "priceMonthly": "$59",
+        "priceYearly": "$566",
+        "period": "per clinic",
+        "features": [
+          "Diary and booking",
+          "Patient files",
+          "Prescriptions",
+          "Follow-ups"
+        ],
+        "cta": "See a clinic day"
+      },
+      {
+        "name": "Multi-room",
+        "desc": "Up to 6 rooms",
+        "priceMonthly": "$149",
+        "priceYearly": "$1,430",
+        "period": "per clinic",
+        "features": [
+          "Everything in Clinic",
+          "Lab file attachments",
+          "Billing and receipts",
+          "Reports",
+          "Arabic and English"
+        ],
+        "cta": "Start free trial"
+      },
+      {
+        "name": "Group",
+        "desc": "Several branches",
+        "priceMonthly": "$390",
+        "priceYearly": "$3,744",
+        "period": "per month",
+        "features": [
+          "Branch reports",
+          "Shared patient record",
+          "Roles and audit",
+          "Named support"
+        ],
+        "cta": "Talk to us"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Before you switch",
+    "items": [
+      {
+        "q": "Can we move our paper files?",
+        "a": "Yes. A spreadsheet import brings names, numbers and the last visit, and the paper file can be scanned onto the record as you go."
+      },
+      {
+        "q": "Who can see a patient file?",
+        "a": "Only the people you allow. Assistants can be limited to the diary and billing, with no access to notes."
+      },
+      {
+        "q": "What if the internet drops?",
+        "a": "The diary stays readable offline at the desk, and changes sync when it comes back."
+      }
+    ]
+  },
+  "final": {
+    "title": "See a clinic day",
+    "text": "One diary, one file per patient, follow-ups that send themselves.",
+    "cta": "See a clinic day",
+    "note": "Free for one clinic · No card",
+    "photoAlt": "A clinic desk with a tablet diary"
+  },
+  "form": {
+    "label": "Work email",
+    "placeholder": "you@clinic.com",
+    "button": "See a clinic day",
+    "errorRequired": "Enter your work email to see a clinic day.",
+    "errorEmail": "That address does not look right. Check it and try again.",
+    "success": "Thanks. The sample clinic day is on its way.",
+    "privacyNote": "We use your email only to send the sample day."
+  },
+  "footer": {
+    "tagline": "A small-clinic diary, patient file and follow-up in one place, in Arabic and English.",
+    "product": "Product",
+    "company": "Company",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "rights": "All rights reserved.",
+    "privacyText": "This is a demo privacy notice. Rounds keeps patient records for your clinic only and logs every access.",
+    "termsText": "This is a demo terms notice. Clinics are billed monthly or yearly and can export their records on cancellation."
+  },
+  "cookie": {
+    "text": "We use cookies to keep you signed in and remember your language.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "misc": {
+    "demo": "Sample day",
+    "backTop": "Back to top"
+  }
+}
